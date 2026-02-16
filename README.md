@@ -1,16 +1,18 @@
-# React + Vite
+# Portfólio de Wendel Kauã Alves da Silva
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+👨‍💻 **Fullstack Developer | Backend Focused**
 
-Currently, two official plugins are available:
+Portfólio pessoal desenvolvido com React e Tailwind CSS, destacando meus projetos, habilidades e experiência em backend:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Tecnologias:** Node.js, TypeScript, PostgreSQL, Docker, React, React Native
+- **Projetos em destaque:**
+  - Gym Check-in API: API para gerenciamento de check-ins em academias
+  - Urban Score: Sistema de votação para estabelecimentos
+- **Habilidades:** Criação de APIs REST, banco de dados relacionais, versionamento com Git, deploy de aplicações
 
-## React Compiler
+🔗 **Links importantes:**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Portfólio Online](https://SEU-DEPLOY-AQUI)
+- [GitHub](https://github.com/lednew2004)
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📫 Contato: Wendellkauan870@email.com
