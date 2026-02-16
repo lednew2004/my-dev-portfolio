@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa"; // ou outros ícones que quiser
+import { FaGithub, FaLinkedin } from "react-icons/fa"; // ou outros ícones que quiser
 
 export default function SocialLinks() {
   const links = [
@@ -9,13 +9,8 @@ export default function SocialLinks() {
     },
     {
       icon: <FaLinkedin size={24} />,
-      url: "https://www.linkedin.com/in/wendelkauan/",
+      url: "www.linkedin.com/in/wendel-kauã-alves-da-silva-542607363",
       label: "LinkedIn",
-    },
-    {
-      icon: <FaTwitter size={24} />,
-      url: "https://twitter.com/seu_twitter",
-      label: "Twitter",
     },
   ];
 

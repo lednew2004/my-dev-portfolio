@@ -12,7 +12,7 @@ Portfólio pessoal desenvolvido com React e Tailwind CSS, destacando meus projet
 
 🔗 **Links importantes:**
 
-- [Portfólio Online](https://SEU-DEPLOY-AQUI)
+- [Portfólio Online](https://my-dev-portfolio-steel.vercel.app/)
 - [GitHub](https://github.com/lednew2004)
 
 📫 Contato: Wendellkauan870@email.com
